@@ -1,0 +1,7 @@
+<Solution>
+  <Project Path="finance-traker1.client/finance-traker1.client.esproj">
+    <Build />
+    <Deploy />
+  </Project>
+  <Project Path="finance-traker1.Server/finance-traker1.Server.csproj" />
+</Solution>

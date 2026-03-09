@@ -1,0 +1,6 @@
+@finance_traker1.Server_HostAddress = http://localhost:5227
+
+GET {{finance_traker1.Server_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
